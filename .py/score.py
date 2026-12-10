@@ -5,7 +5,7 @@ ROOT_DIR = Path(__file__).resolve().parent
 
 
 class Score:
-    def __init__(self, scale_factor, small_ratio=0.6):
+    def __init__(self, scale_factor, small_ratio=0.5):
 
         self.img_scorelist = self.load_digits(scale_factor)
         self.img_small_list = self.load_digits(scale_factor * small_ratio)
